@@ -1,29 +1,29 @@
 class Vectrune < Formula
   desc "VectRune CLI tool"
   homepage "https://github.com/davethomas11/vectrune"
-  version "0.3.14"
+  version "0.3.15"
 
   on_macos do
     on_arm do
-      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.14/vectrune-macos-arm64.tar.gz"
-      sha256 "27f2c9aab8e6e32a35f70450c75e4a5862e1ab12d6d2a4cc1ac5d27b7ecc8c17"
+      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.15/vectrune-macos-arm64.tar.gz"
+      sha256 "1706e688da23cc796a3d8662afc7c11323999e222af030d3cd2ac1f4d680ae7a"
     end
 
     on_intel do
-      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.14/vectrune-macos-x86_64.tar.gz"
-      sha256 "18b95fd97a47d47257873b9f2e23043356b5ed4e9170ff6a351b03a812c079aa"
+      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.15/vectrune-macos-x86_64.tar.gz"
+      sha256 "05fbf153d3d5df60d483e51e164c5f44939d6eca29ba4d5cbf449f750429049f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.14/vectrune-linux-arm64.tar.gz"
-      sha256 "56ae8cc6d447a79bfc72e2b4c34c2f3227d82c0aaf9736e05cf4ce9609ab9933"
+      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.15/vectrune-linux-arm64.tar.gz"
+      sha256 "1ea80a53c6e06205cdbbf46c0dc0510701f06e42717f51f785c0d8c58076b607"
     end
 
     on_intel do
-      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.14/vectrune-linux-x86_64.tar.gz"
-      sha256 "9651762e64c44174570ea1418ea067c25a8d63c3b3ad6131c4053fb46b2c0027"
+      url "https://github.com/davethomas11/vectrune/releases/download/v0.3.15/vectrune-linux-x86_64.tar.gz"
+      sha256 "9dfcbd1f1aebcbc5641c0e7e3c68372bea943132a008d05c416fabe2c4c5d4cd"
     end
   end
 
